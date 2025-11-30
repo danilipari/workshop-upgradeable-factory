@@ -55,6 +55,17 @@ npm run upgrade:notarization
 - NFTFactory - deploy standard (~2-3M gas)
 - NFTCloneFactory - minimal proxy EIP-1167 (~200k gas)
 
+## Deploy Sepolia
+
+**Upgradeable (UUPS):**
+- **NotarizationV1 Proxy**: [`0x4476766BabDA383ac2f1853A1caE75D491509e13`](https://sepolia.etherscan.io/address/0x4476766BabDA383ac2f1853A1caE75D491509e13)
+- **NotarizationV1 Implementation**: [`0x12499e26C56439ce2Bed68e86F1464a1dcA06b07`](https://sepolia.etherscan.io/address/0x12499e26C56439ce2Bed68e86F1464a1dcA06b07)
+
+**Factory:**
+- **NFTFactory**: [`0xa6C8FE2abD164617ce0284EE7e66068f38047604`](https://sepolia.etherscan.io/address/0xa6C8FE2abD164617ce0284EE7e66068f38047604)
+- **NFTCloneFactory**: [`0x49a650e94F2645A02425Aec41858444FC8d76f77`](https://sepolia.etherscan.io/address/0x49a650e94F2645A02425Aec41858444FC8d76f77)
+- **NFTCloneFactory Implementation**: [`0x718a0710Dd12ccbAbE98397B04C4cCDe70a6C17a`](https://sepolia.etherscan.io/address/0x718a0710Dd12ccbAbE98397B04C4cCDe70a6C17a)
+
 ## Note
 
 - UUPS: upgrade logic nell'implementazione
