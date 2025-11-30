@@ -1,0 +1,48 @@
+{
+  "name": "workshop-upgradeable-factory",
+  "version": "1.0.0",
+  "description": "Workshop su contratti upgradeable e factory pattern",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:notarization": "hardhat run scripts/1-deploy-notarization.ts",
+    "upgrade:notarization": "hardhat run scripts/2-upgrade-notarization.ts",
+    "deploy:factory": "hardhat run scripts/3-deploy-factory.ts",
+    "deploy:clone-factory": "hardhat run scripts/4-deploy-clone-factory.ts",
+    "deploy:notarization:amoy": "hardhat run scripts/1-deploy-notarization.ts --network amoy",
+    "upgrade:notarization:amoy": "hardhat run scripts/2-upgrade-notarization.ts --network amoy",
+    "deploy:factory:amoy": "hardhat run scripts/3-deploy-factory.ts --network amoy",
+    "deploy:clone-factory:amoy": "hardhat run scripts/4-deploy-clone-factory.ts --network amoy",
+    "deploy:notarization:sepolia": "hardhat run scripts/1-deploy-notarization.ts --network sepolia",
+    "upgrade:notarization:sepolia": "hardhat run scripts/2-upgrade-notarization.ts --network sepolia",
+    "deploy:factory:sepolia": "hardhat run scripts/3-deploy-factory.ts --network sepolia",
+    "deploy:clone-factory:sepolia": "hardhat run scripts/4-deploy-clone-factory.ts --network sepolia"
+  },
+  "keywords": ["solidity", "hardhat", "upgradeable", "factory", "nft"],
+  "author": "Dani Lipari",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.2",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@nomicfoundation/hardhat-verify": "^3.0.7",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/node": "^24.10.1",
+    "chai": "^6.2.1",
+    "ethers": "^6.15.0",
+    "hardhat": "^2.27.1",
+    "hardhat-gas-reporter": "^2.3.0",
+    "solidity-coverage": "^0.8.16",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "dotenv": "^17.2.3"
+  }
+}
